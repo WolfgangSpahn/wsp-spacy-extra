@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data files
+data/
+
+# VS Code
+.vscode/
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Test and coverage
+.coverage
+.tox/
+.nox/
+.cache/
+pytest_cache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Misc
+*.swp
+*.swo
+
+# Data
+*.csv
+*.tsv
+*.dat
+*.tmp
+
+# Rich output
+rich.log
+
+# Uv files
+uv.lock
